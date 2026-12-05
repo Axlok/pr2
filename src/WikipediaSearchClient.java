@@ -27,16 +27,11 @@ public class WikipediaSearchClient {
                 .timeout(Duration.ofSeconds(10))
                 .header("da", "das")
                 .build();
-        try {
+
             HttpResponse<String> response = httpClient.send(request, HttpResponse.BodyHandlers.ofString());
             if(response.statusCode() != 200) {
                 throw new IOException("Ошибка");
             }
             return response.body();
-        }
-        catch (IOException e){
-            Thread.currentThread().interrupt();
-            throw new IOException("Jib,r", e);
-        }
     }
 }
