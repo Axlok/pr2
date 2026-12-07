@@ -1,7 +1,7 @@
 import java.util.Scanner;
 
 public class StringInput {
-    private Scanner scanner;
+    private Scanner scanner = new Scanner(System.in);
 
     public void setScanner(Scanner scanner) {
         this.scanner = scanner;

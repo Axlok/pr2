@@ -24,7 +24,7 @@ public class WikipediaSearchClient {
                 .uri(URI.create(fullURL))
                 .GET()
                 .timeout(Duration.ofSeconds(10))
-                .header("da", "das")
+                .header("User-Agent", "WikiSearchApp/1.0 (student project)")
                 .build();
 
             HttpResponse<String> response = httpClient.send(request, HttpResponse.BodyHandlers.ofString());

@@ -1,4 +1,3 @@
-import javax.naming.directory.SearchResult;
 import java.util.List;
 
 public class WikiRespone {
@@ -7,9 +6,9 @@ public class WikiRespone {
         return query;
     }
     public static class QueryData{
-        private List<SearchResult> searrch;
+        private List<SearchResult> search;
         public List<SearchResult> GetSearch(){
-            return searrch;
+            return search;
         }
     }
 
